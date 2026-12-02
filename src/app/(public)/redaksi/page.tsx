@@ -24,106 +24,116 @@ const defaultMembers: EditorialMember[] = [
   {
     id: 1,
     section: 'penanggung_jawab',
-    name: 'Dewan Pembina & Pengarah',
-    role_title: 'Penanggung Jawab Umum & Kelembagaan',
+    name: 'Tryana',
+    role_title: 'Pembina',
     affiliation: 'Sarana Media Informasi dan Sastra',
     email: 'pembina@smita.id',
     sort_order: 1,
   },
   {
     id: 2,
-    section: 'pimpinan_redaksi',
-    name: 'Dr. Misbah Priagung Nursalim, S.S., M.Pd.',
-    role_title: 'Pemimpin Redaksi / Penanggung Jawab Redaksi',
+    section: 'penanggung_jawab',
+    name: 'Misbah Priagung Nursalim',
+    role_title: 'Penanggung Jawab',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    email: 'redaksi@smita.id',
     sort_order: 2,
   },
   {
     id: 3,
-    section: 'dewan_redaksi',
-    name: 'Tim Kurator Sastra Liris',
-    role_title: 'Kurator Puisi & Puitika',
-    sub_rubrik: 'Puisi',
+    section: 'pimpinan_redaksi',
+    name: 'Sugiyarto',
+    role_title: 'Pemimpin Redaksi',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    sort_order: 10,
+    email: 'redaksi@smita.id',
+    sort_order: 3,
   },
   {
     id: 4,
-    section: 'dewan_redaksi',
-    name: 'Tim Kurator Prosa Kreatif',
-    role_title: 'Kurator Cerpen & Prosa Fiksi',
-    sub_rubrik: 'Cerpen',
+    section: 'pimpinan_redaksi',
+    name: 'Ulfah Julianti',
+    role_title: 'Sekretaris Redaksi',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    sort_order: 11,
+    sort_order: 4,
   },
   {
     id: 5,
     section: 'dewan_redaksi',
-    name: 'Dewan Editor Esai Sastra',
-    role_title: 'Editor Esai Sastra & Telaah Kritis',
-    sub_rubrik: 'Esai',
+    name: 'Natalia Endah Hapsari',
+    role_title: 'Bidang Redaksi dan Peliputan',
+    sub_rubrik: 'Redaksi dan Peliputan',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    sort_order: 12,
+    sort_order: 10,
   },
   {
     id: 6,
     section: 'dewan_redaksi',
-    name: 'Dewan Editor Opini Budaya',
-    role_title: 'Editor Opini Publik & Dialektika Kebudayaan',
-    sub_rubrik: 'Opini',
+    name: 'Dwi Septiani',
+    role_title: 'Bidang Penyuntingan',
+    sub_rubrik: 'Penyuntingan',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    sort_order: 13,
+    sort_order: 11,
   },
   {
     id: 7,
-    section: 'dewan_redaksi',
-    name: 'Dewan Kurator Resensi Buku',
-    role_title: 'Kurator Resensi & Kritik Buku',
-    sub_rubrik: 'Resensi',
-    affiliation: 'Sarana Media Informasi dan Sastra',
-    sort_order: 14,
-  },
-  {
-    id: 8,
-    section: 'dewan_redaksi',
-    name: 'Dewan Kurator Serial Novel',
-    role_title: 'Kurator Serial Novel & Karya Panjang',
-    sub_rubrik: 'Novel',
-    affiliation: 'Sarana Media Informasi dan Sastra',
-    sort_order: 15,
-  },
-  {
-    id: 9,
     section: 'tata_usaha',
-    name: 'Sekretariat Redaksi',
-    role_title: 'Administrasi, Sirkulasi & Naskah',
-    sub_rubrik: 'Administrasi & Naskah',
+    name: 'Alya Salsabilah',
+    role_title: 'Bidang Multimedia dan Desain',
+    sub_rubrik: 'Multimedia & Desain',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    email: 'admin@smita.id',
     sort_order: 20,
   },
   {
-    id: 10,
+    id: 8,
     section: 'tata_usaha',
-    name: 'Divisi Teknologi & Tata Rancang',
-    role_title: 'Teknis Portal & Tata Artistik',
-    sub_rubrik: 'Teknis & Tata Rancang',
+    name: 'Arif Frima Ari Suwadji',
+    role_title: 'Bidang Teknologi dan Web',
+    sub_rubrik: 'Teknologi & Web',
     affiliation: 'Sarana Media Informasi dan Sastra',
     email: 'support@smita.id',
     sort_order: 21,
   },
   {
-    id: 11,
+    id: 9,
     section: 'tata_usaha',
-    name: 'Divisi Hubungan Kemitraan & Distribusi',
-    role_title: 'Kemitraan, Publikasi & Distribusi',
-    sub_rubrik: 'Kemitraan & Distribusi',
+    name: 'Erdiansyah',
+    role_title: 'Bidang Teknologi dan Web',
+    sub_rubrik: 'Teknologi & Web',
     affiliation: 'Sarana Media Informasi dan Sastra',
-    email: 'marketing@smita.id',
+    email: 'support@smita.id',
     sort_order: 22,
   },
+  {
+    id: 10,
+    section: 'tata_usaha',
+    name: 'Zaky Mubarok',
+    role_title: 'Bidang Media Sosial dan Distribusi',
+    sub_rubrik: 'Media Sosial & Distribusi',
+    affiliation: 'Sarana Media Informasi dan Sastra',
+    sort_order: 23,
+  },
+  {
+    id: 11,
+    section: 'tata_usaha',
+    name: 'Ade Holisoh',
+    role_title: 'Bidang Kemitraan dan Bisnis',
+    sub_rubrik: 'Kemitraan & Bisnis',
+    affiliation: 'Sarana Media Informasi dan Sastra',
+    email: 'marketing@smita.id',
+    sort_order: 24,
+  },
+  {
+    id: 12,
+    section: 'tata_usaha',
+    name: 'Nugroho Widhi Pratomo',
+    role_title: 'Bidang Administrasi dan Pengembangan SDM',
+    sub_rubrik: 'Administrasi & Pengembangan SDM',
+    affiliation: 'Sarana Media Informasi dan Sastra',
+    email: 'admin@smita.id',
+    sort_order: 25,
+  },
 ];
+
+const RUBRIK_LIST = ['Puisi', 'Cerpen', 'Esai', 'Opini', 'Resensi', 'Novel'];
 
 export default function RedaksiPage() {
   const [members, setMembers] = useState<EditorialMember[]>(defaultMembers);
@@ -255,14 +265,16 @@ export default function RedaksiPage() {
             </div>
 
             <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
-              {dewanRedaksiByRubrik.map(([rubrik, memberList]) => (
+              {dewanRedaksiByRubrik.map(([rubrik, memberList]) => {
+                const isRubrik = RUBRIK_LIST.includes(rubrik);
+                return (
                 <div key={rubrik} className="rounded-xl border border-tinta-100 bg-latar/40 p-5 space-y-3">
                   <div className="flex items-center justify-between border-b border-tinta-200/60 pb-2">
                     <span className="label-mikro text-emas-800 font-bold uppercase tracking-wider">
-                      Rubrik {rubrik}
+                      {isRubrik ? `Rubrik ${rubrik}` : `Bidang ${rubrik}`}
                     </span>
                     <span className="text-[11px] font-medium text-tinta-500">
-                      {memberList.length} Kurator / Editor
+                      {memberList.length} {isRubrik ? 'Kurator / Editor' : 'Pengurus'}
                     </span>
                   </div>
 
@@ -280,7 +292,8 @@ export default function RedaksiPage() {
                     ))}
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
           </section>
 
