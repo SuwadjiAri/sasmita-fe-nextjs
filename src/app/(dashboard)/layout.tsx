@@ -28,7 +28,7 @@ const redaksiMenus = [
 ];
 
 const adminMenus = [
-  { href: '/dashboard/admin/articles', label: 'Kelola Konten', icon: FileText },
+  { href: '/dashboard/admin/articles', label: 'Kelola Karya', icon: FileText },
   { href: '/dashboard/admin/users', label: 'Kelola Pengguna', icon: Users },
   { href: '/dashboard/admin/editorial', label: 'Kelola Redaksi', icon: Award },
   { href: '/dashboard/admin/finance', label: 'Laporan Keuangan', icon: DollarSign },

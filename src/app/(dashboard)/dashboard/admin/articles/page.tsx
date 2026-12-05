@@ -197,7 +197,7 @@ export default function AdminArticlesPage() {
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-emas-50 text-emas-700">
               <FileText className="h-4 w-4" />
             </span>
-            <h1 className="text-2xl font-bold tracking-tight text-tinta-900">Kelola Konten</h1>
+            <h1 className="text-2xl font-bold tracking-tight text-tinta-900">Kelola Karya</h1>
           </div>
           <p className="text-sm text-tinta-500 mt-1">
             Moderasi, kurasi, dan kelola seluruh karya sastra, opini, esai, dan serial novel di platform smita.id.
