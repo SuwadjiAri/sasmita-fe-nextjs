@@ -4,7 +4,8 @@ import { Suspense, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import api from '@/lib/api';
-import { KeyRound, CheckCircle, ArrowLeft, Lock } from 'lucide-react';
+import { KeyRound, CheckCircle, ArrowLeft } from 'lucide-react';
+import PasswordInput from '@/components/ui/PasswordInput';
 
 function ResetPasswordForm() {
   const router = useRouter();
@@ -143,38 +144,28 @@ function ResetPasswordForm() {
 
           <div>
             <label htmlFor="password" className="label-input">Kata Sandi Baru</label>
-            <div className="relative">
-              <input
-                id="password"
-                type="password"
-                autoComplete="new-password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                className="kolom-isian pr-10"
-                placeholder="Minimal 8 karakter"
-                required
-                minLength={8}
-              />
-              <Lock className="absolute right-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-tinta-400 pointer-events-none" />
-            </div>
+            <PasswordInput
+              id="password"
+              autoComplete="new-password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              placeholder="Minimal 8 karakter"
+              required
+              minLength={8}
+            />
           </div>
 
           <div>
             <label htmlFor="confirmPassword" className="label-input">Ulangi Kata Sandi Baru</label>
-            <div className="relative">
-              <input
-                id="confirmPassword"
-                type="password"
-                autoComplete="new-password"
-                value={confirmPassword}
-                onChange={(e) => setConfirmPassword(e.target.value)}
-                className="kolom-isian pr-10"
-                placeholder="Ketik ulang kata sandi di atas"
-                required
-                minLength={8}
-              />
-              <Lock className="absolute right-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-tinta-400 pointer-events-none" />
-            </div>
+            <PasswordInput
+              id="confirmPassword"
+              autoComplete="new-password"
+              value={confirmPassword}
+              onChange={(e) => setConfirmPassword(e.target.value)}
+              placeholder="Ketik ulang kata sandi di atas"
+              required
+              minLength={8}
+            />
           </div>
 
           <button

@@ -5,6 +5,7 @@ import { useAuthStore } from '@/stores/auth-store';
 import api from '@/lib/api';
 import { UserCircle, Lock, Save, Camera, Trash2 } from 'lucide-react';
 import ImageCropperModal from '@/components/ui/ImageCropperModal';
+import PasswordInput from '@/components/ui/PasswordInput';
 
 const API = process.env.NEXT_PUBLIC_API_URL || '';
 
@@ -242,21 +243,17 @@ export default function ProfilePage() {
         <form onSubmit={handleChangePassword} className="space-y-4">
           <div>
             <label className="block text-sm font-medium text-tinta-700 mb-1">Password Lama</label>
-            <input
-              type="password"
+            <PasswordInput
               value={currentPassword}
               onChange={(e) => setCurrentPassword(e.target.value)}
-              className="kolom-isian"
               required
             />
           </div>
           <div>
             <label className="block text-sm font-medium text-tinta-700 mb-1">Password Baru</label>
-            <input
-              type="password"
+            <PasswordInput
               value={newPassword}
               onChange={(e) => setNewPassword(e.target.value)}
-              className="kolom-isian"
               placeholder="Minimal 8 karakter"
               required
               minLength={8}
@@ -264,11 +261,9 @@ export default function ProfilePage() {
           </div>
           <div>
             <label className="block text-sm font-medium text-tinta-700 mb-1">Konfirmasi Password Baru</label>
-            <input
-              type="password"
+            <PasswordInput
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
-              className="kolom-isian"
               required
               minLength={8}
             />

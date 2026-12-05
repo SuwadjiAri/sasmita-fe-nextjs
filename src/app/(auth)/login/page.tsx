@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useAuthStore } from '@/stores/auth-store';
 import GoogleSignInButton from '@/components/auth/GoogleSignInButton';
+import PasswordInput from '@/components/ui/PasswordInput';
 
 export default function LoginPage() {
   const router = useRouter();
@@ -57,13 +58,11 @@ export default function LoginPage() {
 
         <div>
           <label htmlFor="password" className="label-input">Kata Sandi</label>
-          <input
+          <PasswordInput
             id="password"
-            type="password"
             autoComplete="current-password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="kolom-isian"
             required
           />
         </div>
