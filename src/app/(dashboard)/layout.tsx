@@ -109,9 +109,14 @@ export default function DashboardLayout({
     );
   }
 
+  const isOperator = Boolean(user.is_redaksi || user.is_admin);
+  const visibleMemberMenus = isOperator
+    ? memberMenus.filter((m) => m.href === '/dashboard/notifications')
+    : memberMenus;
+
   const allMenus = [
-    { section: 'Menu', items: memberMenus },
-    ...(user.is_redaksi ? [{ section: 'Editor & Redaksi', items: redaksiMenus }] : []),
+    { section: 'Menu', items: visibleMemberMenus },
+    ...(user.is_redaksi ? [{ section: 'Dewan Redaksi', items: redaksiMenus }] : []),
     ...(user.is_admin ? [{ section: 'Admin', items: adminMenus }] : []),
   ];
 
